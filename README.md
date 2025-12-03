@@ -1,2 +1,3 @@
 # NPCAIBasic
-Material didáctico con Behaviour Tree escalable y reutilizable.
+Recursos formativos con un Behaviour Tree flexible, escalable y pensado para reutilizar en múltiples comportamientos de NPC.
+
