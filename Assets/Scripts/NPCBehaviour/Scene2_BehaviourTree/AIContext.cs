@@ -12,6 +12,7 @@ public class AIContext
     public FOVDetector fovDetector;
     public Transform playerTransform;
     public Transform lastGreetedNpc;
+    public bool shouldGreet = false;
 
     public AIContext(IAINpc npc)
     {

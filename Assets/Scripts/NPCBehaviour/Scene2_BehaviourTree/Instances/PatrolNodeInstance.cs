@@ -36,6 +36,7 @@ public class PatrolNodeInstance : NodeInstance
                 context.lastGreetedNpc = detected;
 
                 ResetEverything(context);
+                context.shouldGreet = true;
                 return NodeState.Failure; // Selector will move to next option
             }
 

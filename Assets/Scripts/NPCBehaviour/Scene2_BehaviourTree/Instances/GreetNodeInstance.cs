@@ -15,6 +15,12 @@ public class GreetNodeInstance : NodeInstance
 
     public override NodeState Run(AIContext context)
     {
+        if (!context.shouldGreet)
+        {
+            ResetEverything(context);
+            return NodeState.Failure;
+        }
+
         if (!isStarted)
         {
             isStarted = true;
@@ -47,5 +53,6 @@ public class GreetNodeInstance : NodeInstance
         timer = 0f;
         isStarted = false;
         context.lastGreetedNpc = null;
+        context.shouldGreet = false;
     }
 }
